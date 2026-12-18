@@ -3,7 +3,7 @@
     "unit": "円/5kg（税込）",
     "source": "農林水産省「スーパーでの販売数量・価格の推移（KSP-POSデータ全国、週次）」を加工して作成",
     "source_url": "https://www.maff.go.jp/j/nousan/kokumotu/ksppos.pdf",
-    "published": "2026-12-11",
+    "published": "2026-12-18",
     "weeks": [
       {
         "week_start": "2025-02-03",
@@ -676,10 +676,17 @@
         "brand": 2737,
         "blend": 2545,
         "average": 2704
+      },
+      {
+        "week_start": "2026-12-07",
+        "week_end": "2026-12-13",
+        "brand": 2773,
+        "blend": 2548,
+        "average": 2734
       }
     ]
   },
-  "updated_at": "2026-12-12T01:58:16+00:00",
+  "updated_at": "2026-12-18T15:27:54+00:00",
   "wholesale_monthly": {
     "unit": "円/玄米60kg（税込）",
     "source": "農林水産省「米の相対取引価格・数量」を加工して作成",
@@ -2340,71 +2347,71 @@
   },
   "forecast": {
     "method": "減衰トレンド付き指数平滑法（過去の店頭価格のみ）",
-    "based_on": "2026-11-30",
-    "direction": "down",
+    "based_on": "2026-12-07",
+    "direction": "flat",
     "weeks": [
-      {
-        "week_start": "2026-12-07",
-        "week_end": "2026-12-13",
-        "mid": 2693,
-        "low": 2641,
-        "high": 2745
-      },
       {
         "week_start": "2026-12-14",
         "week_end": "2026-12-20",
-        "mid": 2683,
-        "low": 2595,
-        "high": 2770
+        "mid": 2727,
+        "low": 2676,
+        "high": 2778
       },
       {
         "week_start": "2026-12-21",
         "week_end": "2026-12-27",
-        "mid": 2674,
-        "low": 2556,
-        "high": 2792
+        "mid": 2728,
+        "low": 2642,
+        "high": 2813
       },
       {
         "week_start": "2026-12-28",
         "week_end": "2027-01-03",
-        "mid": 2667,
-        "low": 2520,
-        "high": 2814
+        "mid": 2728,
+        "low": 2612,
+        "high": 2844
       },
       {
         "week_start": "2027-01-04",
         "week_end": "2027-01-10",
-        "mid": 2661,
-        "low": 2488,
-        "high": 2835
+        "mid": 2728,
+        "low": 2584,
+        "high": 2873
       },
       {
         "week_start": "2027-01-11",
         "week_end": "2027-01-17",
-        "mid": 2657,
-        "low": 2458,
-        "high": 2856
+        "mid": 2729,
+        "low": 2558,
+        "high": 2900
       },
       {
         "week_start": "2027-01-18",
         "week_end": "2027-01-24",
-        "mid": 2653,
-        "low": 2430,
-        "high": 2877
+        "mid": 2729,
+        "low": 2533,
+        "high": 2925
       },
       {
         "week_start": "2027-01-25",
         "week_end": "2027-01-31",
-        "mid": 2651,
-        "low": 2404,
-        "high": 2897
+        "mid": 2729,
+        "low": 2509,
+        "high": 2949
+      },
+      {
+        "week_start": "2027-02-01",
+        "week_end": "2027-02-07",
+        "mid": 2729,
+        "low": 2486,
+        "high": 2972
       }
     ],
     "backtest": {
       "weeks_ahead": 4,
-      "model_mae": 94,
-      "naive_mae": 117,
-      "samples": 62
+      "model_mae": 93,
+      "naive_mae": 116,
+      "samples": 63
     }
   }
 }
